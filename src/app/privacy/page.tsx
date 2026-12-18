@@ -1,9 +1,10 @@
 import type { Metadata } from "next";
 import Link from "next/link";
+import { AnalyticsDisclosure } from "@/components/AnalyticsChoice";
 
 export const metadata: Metadata = {
-  title: "Privacy Policy | Parque Bicentenario Travel Guide",
-  description: "Privacy policy for Parque Bicentenario Travel Guide",
+  title: "Privacy Policy | Mirador Cruz del Cóndor Travel Guide",
+  description: "Privacy policy for Mirador Cruz del Cóndor Travel Guide",
 };
 
 export default function PrivacyPage() {
@@ -13,9 +14,7 @@ export default function PrivacyPage() {
         <h1 style={{ fontFamily: "var(--font-display)", fontSize: "2.5rem", color: "var(--color-deep)", marginBottom: "1rem" }}>
           隐私政策
         </h1>
-        <p style={{ color: "var(--color-stone)", marginBottom: "2rem" }}>
-          最后更新时间：2026年6月
-        </p>
+        <AnalyticsDisclosure />
 
         <section style={{ marginBottom: "2rem" }}>
           <h2 style={{ fontFamily: "var(--font-display)", fontSize: "1.5rem", color: "var(--color-deep)", marginBottom: "1rem" }}>
